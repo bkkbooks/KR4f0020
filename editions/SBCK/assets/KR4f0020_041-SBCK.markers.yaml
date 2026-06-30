@@ -1,0 +1,14 @@
+canonical_identifier: bkk:krp/KR4f0020/SBCK/v1/markers/41
+seq: 41
+markers:
+  front: []
+  body:
+  - {type: 'kr:newline', offset: 0, content: '
+
+      ', id: KR4f0020_SBCK_041-bkkkrnewl1}
+  - {type: line-break, offset: 0, content: '', id: KR4f0020_SBCK_039-13b01}
+  - {type: 'kr:newline', offset: 1, content: '
+
+      ', id: KR4f0020_SBCK_041-bkkkrnewl2}
+  back: []
+hash: sha256:4ec7795e3cea3d46cd45212c006442f7eaf5bd26b9794eddf1aa1dbc22b69d83

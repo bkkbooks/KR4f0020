@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR4f0020/SBCK/v1/juan/45
+seq: 45
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 日
+  hash: sha256:85217f7aff77841438439fb3e7cf37bb3062fb026453c7692247d3a5641a0115
+metadata:
+  title: 堯峰文鈔
+  edition:
+    short: SBCK
+    label: 【四部叢刊】
+  date: '2015-08-25 00:28:50.862816'
+  source:
+    repository: kanripo
+    path: KR4f0020/KR4f0020_045.txt
+hash: sha256:93b56f2063fd68949ffef4865c68ee117f2d944d5aaa67a4a9a6fdabb7fa0997

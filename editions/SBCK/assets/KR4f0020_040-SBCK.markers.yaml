@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR4f0020/SBCK/v1/markers/40
+seq: 40
+markers:
+  front: []
+  body:
+  - {type: 'kr:newline', offset: 0, content: '
+
+      ', id: KR4f0020_SBCK_040-bkkkrnewl1}
+  - {type: page-break, offset: 0, content: '', id: KR4f0020_SBCK_040-1a}
+  - {type: 'kr:newline', offset: 0, content: '
+
+      ', id: KR4f0020_SBCK_040-bkkkrnewl2}
+  - {type: line-break, offset: 0, content: '', id: KR4f0020_SBCK_040-1a01}
+  - {type: 'kr:newline', offset: 1, content: '
+
+      ', id: KR4f0020_SBCK_040-bkkkrnewl3}
+  back: []
+hash: sha256:978eeac3c4cb690419bee1ee9e6808483238568c8294bb1f7be691c8f82d82ff

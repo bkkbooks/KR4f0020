@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR4f0020/SBCK/v1/juan/42
+seq: 42
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 莊
+  hash: sha256:2d9731f8e0910fb73ea54d3491445d24f588de7a4c9c642eb3d4f8fdd35dd839
+metadata:
+  title: 堯峰文鈔
+  edition:
+    short: SBCK
+    label: 【四部叢刊】
+  date: '2015-08-25 00:28:50.862816'
+  source:
+    repository: kanripo
+    path: KR4f0020/KR4f0020_042.txt
+hash: sha256:d39d49e660a2aafe012662f9a1e84a5c14952599df6febb676706c01501c3583
