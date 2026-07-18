@@ -21,6 +21,7 @@ markers:
   - {type: line-break, offset: 16, content: '', id: KR4f0020_WYG_035-1a03}
   - {type: indent, offset: 16, content: 　　, id: KR4f0020_krp_035-bkkind3}
   - {type: punctuation, offset: 18, content: (, id: KR4f0020_krp_035-bkkpn1}
+  - {type: voice, offset: 18, length: 4, name: note, id: n1}
   - {type: punctuation, offset: 22, content: /, id: KR4f0020_krp_035-bkkpn2}
   - {type: punctuation, offset: 22, content: ), id: KR4f0020_krp_035-bkkpn3}
   - {type: 'kr:newline', offset: 22, content: '
@@ -3004,4 +3005,4 @@ markers:
   - {type: variant, offset: 9635, length: 0, content: '', SBCK: 終康熙壬申四月既望樸學齋冩堯峯文鈔卷三十六門人􅃸官林佶編}
   - {type: page-break, offset: 9635, content: '', id: KR4f0020_SBCK_036-1a}
   back: []
-hash: sha256:05628061badb92cd6e816daee63d0ff0eb2d122bd0b9c6d7b4b3985df73d8973
+hash: sha256:1ec5d07ac5527393789919f5479f816d20c0239cf7abdc5c3b29d13f8a0662a6

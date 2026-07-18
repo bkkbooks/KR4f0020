@@ -22,6 +22,7 @@ markers:
   - {type: indent, offset: 15, content: 　　, id: KR4f0020_krp_016-bkkind3}
   - {type: substitution, offset: 15, original: 誌, replacement: 志, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16470}}
   - {type: punctuation, offset: 18, content: (, id: KR4f0020_krp_016-bkkpn1}
+  - {type: voice, offset: 18, length: 3, name: note, id: n1}
   - {type: punctuation, offset: 21, content: /, id: KR4f0020_krp_016-bkkpn2}
   - {type: punctuation, offset: 21, content: ), id: KR4f0020_krp_016-bkkpn3}
   - {type: 'kr:newline', offset: 21, content: '
@@ -2335,4 +2336,4 @@ markers:
   - {type: variant, offset: 7357, length: 0, content: '', SBCK: 終堯峯文鈔卷十七門人􅇋官林佶編}
   - {type: page-break, offset: 7357, content: '', id: KR4f0020_SBCK_017-1a}
   back: []
-hash: sha256:a14e72b4482ffc797dacaeb5a92a4923f1e9b6cd9be6258d78eeed4fbaf8eb4c
+hash: sha256:449739e1bca0a96d60dac1a46d90c5c4adac27ea3084365b807a14f283033f69

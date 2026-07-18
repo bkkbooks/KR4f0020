@@ -899,6 +899,7 @@ markers:
       ', id: KR4f0020_SBCK_024-bkkkrnewl171}
   - {type: line-break, offset: 3800, content: '', id: KR4f0020_SBCK_024-8a19}
   - {type: punctuation, offset: 3807, content: (, id: KR4f0020_SBCK_024-bkkpn1}
+  - {type: voice, offset: 3807, length: 8, name: note, id: n1}
   - {type: punctuation, offset: 3811, content: /, id: KR4f0020_SBCK_024-bkkpn2}
   - {type: line-break, offset: 3811, content: '', id: KR4f0020_SBCK_024-8a20}
   - {type: punctuation, offset: 3815, content: ), id: KR4f0020_SBCK_024-bkkpn3}
@@ -1286,4 +1287,4 @@ markers:
 
       ', id: KR4f0020_SBCK_024-bkkkrnewl244}
   back: []
-hash: sha256:d4acdfb4d1c8f5a60d5a482c96cb5a5f8c0bef5a6bec55fcbcee5c9cef40fa74
+hash: sha256:cb556217f3f1138715ba4846d11ad7d233028be00a60da019e184ed7bca5ff6b

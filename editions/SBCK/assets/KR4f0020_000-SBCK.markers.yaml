@@ -5,8 +5,9 @@ markers:
   body:
   - {type: line-break, offset: 0, content: '', id: KR4f0020_SBCK_000-front01}
   - {type: punctuation, offset: 0, content: (, id: KR4f0020_SBCK_000-bkkpn1}
+  - {type: 'voice:problem', offset: 0, length: 0, id: KR4f0020_SBCK_000-bkkvprob1, source: parens, bucket: body, code: unmatched-open, message: unmatched '(' at offset 0}
   - {type: 'kr:newline', offset: 1, content: '
 
       ', id: KR4f0020_SBCK_000-bkkkrnewl1}
   back: []
-hash: sha256:de59b80680349cdce0030d4aa021f3a58b76c0b488ffbf4a7dc8fb72118fe7b7
+hash: sha256:64499a3a40e8fa7e5d11362e5c7c3b19c4294d3fe8792831b4925db3ad61415d

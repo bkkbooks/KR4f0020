@@ -21,6 +21,7 @@ markers:
   - {type: line-break, offset: 16, content: '', id: KR4f0020_WYG_025-1a03}
   - {type: indent, offset: 16, content: 　　, id: KR4f0020_krp_025-bkkind3}
   - {type: punctuation, offset: 18, content: (, id: KR4f0020_krp_025-bkkpn1}
+  - {type: voice, offset: 18, length: 4, name: note, id: n1}
   - {type: punctuation, offset: 22, content: /, id: KR4f0020_krp_025-bkkpn2}
   - {type: punctuation, offset: 22, content: ), id: KR4f0020_krp_025-bkkpn3}
   - {type: 'kr:newline', offset: 22, content: '
@@ -487,6 +488,7 @@ markers:
   - {type: line-break, offset: 1526, content: '', id: KR4f0020_WYG_025-6a02}
   - {type: variant, offset: 1533, length: 1, content: 數, SBCK: 􅁆}
   - {type: punctuation, offset: 1534, content: (, id: KR4f0020_krp_025-bkkpn4}
+  - {type: voice, offset: 1534, length: 6, name: note, id: n2}
   - {type: variant, offset: 1536, length: 1, content: 荒, SBCK: 􅂽}
   - {type: punctuation, offset: 1537, content: /, id: KR4f0020_krp_025-bkkpn5}
   - {type: variant, offset: 1538, length: 1, content: 别, SBCK: 別}
@@ -494,6 +496,7 @@ markers:
   - {type: substitution, offset: 1541, original: 襍, replacement: 雜, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16376}}
   - {type: variant, offset: 1546, length: 1, content: 數, SBCK: 􅁆}
   - {type: punctuation, offset: 1547, content: (, id: KR4f0020_krp_025-bkkpn7}
+  - {type: voice, offset: 1547, length: 25, name: note, id: n3}
   - {type: punctuation, offset: 1551, content: /, id: KR4f0020_krp_025-bkkpn8}
   - {type: punctuation, offset: 1555, content: ), id: KR4f0020_krp_025-bkkpn9}
   - {type: 'kr:newline', offset: 1555, content: '
@@ -518,6 +521,7 @@ markers:
   - {type: variant, offset: 1587, length: 1, content: 數, SBCK: 􅁆}
   - {type: variant, offset: 1602, length: 1, content: 數, SBCK: 􅁆}
   - {type: punctuation, offset: 1603, content: (, id: KR4f0020_krp_025-bkkpn13}
+  - {type: voice, offset: 1603, length: 13, name: note, id: n4}
   - {type: punctuation, offset: 1607, content: /, id: KR4f0020_krp_025-bkkpn14}
   - {type: punctuation, offset: 1611, content: ), id: KR4f0020_krp_025-bkkpn15}
   - {type: 'kr:newline', offset: 1611, content: '
@@ -529,6 +533,7 @@ markers:
   - {type: punctuation, offset: 1616, content: ), id: KR4f0020_krp_025-bkkpn18}
   - {type: variant, offset: 1622, length: 1, content: 數, SBCK: 􅁆}
   - {type: punctuation, offset: 1623, content: (, id: KR4f0020_krp_025-bkkpn19}
+  - {type: voice, offset: 1623, length: 11, name: note, id: n5}
   - {type: punctuation, offset: 1629, content: /, id: KR4f0020_krp_025-bkkpn20}
   - {type: punctuation, offset: 1634, content: ), id: KR4f0020_krp_025-bkkpn21}
   - {type: 'kr:newline', offset: 1640, content: '
@@ -548,6 +553,7 @@ markers:
       ', id: KR4f0020_krp_025-bkkkrnewl97}
   - {type: line-break, offset: 1684, content: '', id: KR4f0020_WYG_025-6a08}
   - {type: punctuation, offset: 1690, content: (, id: KR4f0020_krp_025-bkkpn22}
+  - {type: voice, offset: 1690, length: 21, name: note, id: n6}
   - {type: variant, offset: 1691, length: 1, content: 寜, SBCK: 寧}
   - {type: substitution, offset: 1691, original: 寜, replacement: 寧, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19886}}
   - {type: variant, offset: 1692, length: 1, content: 鎮, SBCK: 鎭}
@@ -1609,6 +1615,7 @@ markers:
       ', id: KR4f0020_krp_025-bkkkrnewl286}
   - {type: line-break, offset: 5026, content: '', id: KR4f0020_WYG_025-16b08}
   - {type: punctuation, offset: 5034, content: (, id: KR4f0020_krp_025-bkkpn25}
+  - {type: voice, offset: 5034, length: 14, name: note, id: n7}
   - {type: punctuation, offset: 5041, content: /, id: KR4f0020_krp_025-bkkpn26}
   - {type: punctuation, offset: 5048, content: ), id: KR4f0020_krp_025-bkkpn27}
   - {type: 'kr:newline', offset: 5048, content: '
@@ -2470,4 +2477,4 @@ markers:
   - {type: variant, offset: 7737, length: 0, content: '', SBCK: 終堯峯文鈔卷二十六門人􅇋官林佶編}
   - {type: page-break, offset: 7737, content: '', id: KR4f0020_SBCK_026-1a}
   back: []
-hash: sha256:492b34f9e481a9142ea109ac71274f7b16874cdc2e303729fdb30d675bbd8055
+hash: sha256:dde16100641ba4aea4d66ae6bd32bc52b29c14baea66e4ade7de8b0d2c2f8b4d

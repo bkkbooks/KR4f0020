@@ -21,6 +21,7 @@ markers:
   - {type: line-break, offset: 14, content: '', id: KR4f0020_WYG_001-1a03}
   - {type: indent, offset: 14, content: 　　, id: KR4f0020_krp_001-bkkind3}
   - {type: punctuation, offset: 15, content: (, id: KR4f0020_krp_001-bkkpn1}
+  - {type: voice, offset: 15, length: 2, name: note, id: n1}
   - {type: punctuation, offset: 17, content: /, id: KR4f0020_krp_001-bkkpn2}
   - {type: punctuation, offset: 17, content: ), id: KR4f0020_krp_001-bkkpn3}
   - {type: 'kr:newline', offset: 17, content: '
@@ -29,6 +30,7 @@ markers:
   - {type: line-break, offset: 17, content: '', id: KR4f0020_WYG_001-1a04}
   - {type: indent, offset: 17, content: 　　　, id: KR4f0020_krp_001-bkkind4}
   - {type: punctuation, offset: 21, content: (, id: KR4f0020_krp_001-bkkpn4}
+  - {type: voice, offset: 21, length: 2, name: note, id: n2}
   - {type: punctuation, offset: 23, content: /, id: KR4f0020_krp_001-bkkpn5}
   - {type: punctuation, offset: 23, content: ), id: KR4f0020_krp_001-bkkpn6}
   - {type: 'kr:newline', offset: 23, content: '
@@ -122,6 +124,7 @@ markers:
   - {type: indent, offset: 230, content: 　　, id: KR4f0020_krp_001-bkkind5}
   - {type: page-break, offset: 230, content: '', id: KR4f0020_SBCK_001-1b}
   - {type: punctuation, offset: 231, content: (, id: KR4f0020_krp_001-bkkpn7}
+  - {type: voice, offset: 231, length: 2, name: note, id: n3}
   - {type: punctuation, offset: 233, content: /, id: KR4f0020_krp_001-bkkpn8}
   - {type: punctuation, offset: 233, content: ), id: KR4f0020_krp_001-bkkpn9}
   - {type: 'kr:newline', offset: 233, content: '
@@ -239,6 +242,7 @@ markers:
   - {type: line-break, offset: 536, content: '', id: KR4f0020_WYG_001-3a01}
   - {type: indent, offset: 536, content: 　　, id: KR4f0020_krp_001-bkkind7}
   - {type: punctuation, offset: 538, content: (, id: KR4f0020_krp_001-bkkpn10}
+  - {type: voice, offset: 538, length: 2, name: note, id: n4}
   - {type: punctuation, offset: 540, content: /, id: KR4f0020_krp_001-bkkpn11}
   - {type: punctuation, offset: 540, content: ), id: KR4f0020_krp_001-bkkpn12}
   - {type: 'kr:newline', offset: 540, content: '
@@ -257,6 +261,7 @@ markers:
   - {type: line-break, offset: 557, content: '', id: KR4f0020_WYG_001-3a03}
   - {type: indent, offset: 557, content: 　　　　, id: KR4f0020_krp_001-bkkind9}
   - {type: punctuation, offset: 562, content: (, id: KR4f0020_krp_001-bkkpn13}
+  - {type: voice, offset: 562, length: 7, name: note, id: n5}
   - {type: punctuation, offset: 569, content: /, id: KR4f0020_krp_001-bkkpn14}
   - {type: punctuation, offset: 569, content: ), id: KR4f0020_krp_001-bkkpn15}
   - {type: 'kr:newline', offset: 569, content: '
@@ -566,6 +571,7 @@ markers:
   - {type: line-break, offset: 1652, content: '', id: KR4f0020_WYG_001-6b03}
   - {type: indent, offset: 1652, content: 　　　　, id: KR4f0020_krp_001-bkkind11}
   - {type: punctuation, offset: 1653, content: (, id: KR4f0020_krp_001-bkkpn16}
+  - {type: voice, offset: 1653, length: 7, name: note, id: n6}
   - {type: variant, offset: 1654, length: 1, content: 熙, SBCK: 熈}
   - {type: punctuation, offset: 1660, content: /, id: KR4f0020_krp_001-bkkpn17}
   - {type: punctuation, offset: 1660, content: ), id: KR4f0020_krp_001-bkkpn18}
@@ -725,6 +731,7 @@ markers:
   - {type: indent, offset: 2215, content: 　　　, id: KR4f0020_krp_001-bkkind12}
   - {type: punctuation, offset: 2218, content: (, id: KR4f0020_krp_001-bkkpn19}
   - {type: variant, offset: 2218, length: 1, content: 并, SBCK: 幷}
+  - {type: voice, offset: 2218, length: 2, name: note, id: n7}
   - {type: punctuation, offset: 2220, content: /, id: KR4f0020_krp_001-bkkpn20}
   - {type: punctuation, offset: 2220, content: ), id: KR4f0020_krp_001-bkkpn21}
   - {type: 'kr:newline', offset: 2220, content: '
@@ -1236,4 +1243,4 @@ markers:
   - {type: page-break, offset: 3701, content: '', id: KR4f0020_SBCK_001-7b}
   - {type: page-break, offset: 3701, content: '', id: KR4f0020_SBCK_002-1a}
   back: []
-hash: sha256:ea848282671c13b80b9c7e92d29d2bd57ed2692819242d3dc5d9e0f8f026ea72
+hash: sha256:9ef4dc18faa1dc84e780c8d7d362ed9bf135dc623857f8c77c57458bce9b14ac

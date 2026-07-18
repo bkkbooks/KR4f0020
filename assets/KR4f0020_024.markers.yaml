@@ -21,6 +21,7 @@ markers:
   - {type: line-break, offset: 16, content: '', id: KR4f0020_WYG_024-1a03}
   - {type: indent, offset: 16, content: 　　, id: KR4f0020_krp_024-bkkind3}
   - {type: punctuation, offset: 18, content: (, id: KR4f0020_krp_024-bkkpn1}
+  - {type: voice, offset: 18, length: 4, name: note, id: n1}
   - {type: punctuation, offset: 22, content: /, id: KR4f0020_krp_024-bkkpn2}
   - {type: punctuation, offset: 22, content: ), id: KR4f0020_krp_024-bkkpn3}
   - {type: 'kr:newline', offset: 22, content: '
@@ -1231,6 +1232,7 @@ markers:
   - {type: substitution, offset: 3828, original: 毎, replacement: 每, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20789}}
   - {type: variant, offset: 3834, length: 1, content: 負, SBCK: 􅀒}
   - {type: punctuation, offset: 3837, content: (, id: KR4f0020_krp_024-bkkpn4}
+  - {type: voice, offset: 3837, length: 8, name: note, id: n2}
   - {type: punctuation, offset: 3839, content: /, id: KR4f0020_krp_024-bkkpn5}
   - {type: punctuation, offset: 3841, content: ), id: KR4f0020_krp_024-bkkpn6}
   - {type: 'kr:newline', offset: 3841, content: '
@@ -1742,4 +1744,4 @@ markers:
   - {type: variant, offset: 5379, length: 0, content: '', SBCK: 終堯峯文鈔卷二十五門人􅃸官林佶編}
   - {type: page-break, offset: 5379, content: '', id: KR4f0020_SBCK_025-1a}
   back: []
-hash: sha256:deea45ce7d94b8540f815dce9808e7d76925487bd8a9f5fd4aacf0094273ff94
+hash: sha256:97e5fa355584c83d2772aa97aea0c4e3bb3ba6e44c858a1dd4316ce96d3c8ebf

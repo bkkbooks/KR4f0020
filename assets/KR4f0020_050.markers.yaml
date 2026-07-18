@@ -40,6 +40,7 @@ markers:
   - {type: line-break, offset: 15, content: '', id: KR4f0020_WYG_050-1a03}
   - {type: indent, offset: 15, content: 　　, id: KR4f0020_krp_050-bkkind3}
   - {type: punctuation, offset: 19, content: (, id: KR4f0020_krp_050-bkkpn1}
+  - {type: voice, offset: 19, length: 6, name: note, id: n1}
   - {type: punctuation, offset: 25, content: /, id: KR4f0020_krp_050-bkkpn2}
   - {type: punctuation, offset: 25, content: ), id: KR4f0020_krp_050-bkkpn3}
   - {type: 'kr:newline', offset: 25, content: '
@@ -315,6 +316,7 @@ markers:
   - {type: line-break, offset: 760, content: '', id: KR4f0020_WYG_050-4a08}
   - {type: substitution, offset: 769, original: 游, replacement: 遊, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-17515}}
   - {type: punctuation, offset: 779, content: (, id: KR4f0020_krp_050-bkkpn4}
+  - {type: voice, offset: 779, length: 7, name: note, id: n2}
   - {type: punctuation, offset: 781, content: /, id: KR4f0020_krp_050-bkkpn5}
   - {type: punctuation, offset: 783, content: ), id: KR4f0020_krp_050-bkkpn6}
   - {type: 'kr:newline', offset: 783, content: '
@@ -1132,6 +1134,7 @@ markers:
   - {type: line-break, offset: 2609, content: '', id: KR4f0020_WYG_050-13b04}
   - {type: indent, offset: 2609, content: 　　　, id: KR4f0020_krp_050-bkkind49}
   - {type: punctuation, offset: 2611, content: (, id: KR4f0020_krp_050-bkkpn10}
+  - {type: voice, offset: 2611, length: 4, name: note, id: n3}
   - {type: punctuation, offset: 2615, content: /, id: KR4f0020_krp_050-bkkpn11}
   - {type: punctuation, offset: 2615, content: ), id: KR4f0020_krp_050-bkkpn12}
   - {type: 'kr:newline', offset: 2615, content: '
@@ -1271,6 +1274,7 @@ markers:
   - {type: line-break, offset: 2976, content: '', id: KR4f0020_WYG_050-15a06}
   - {type: indent, offset: 2976, content: 　　　, id: KR4f0020_krp_050-bkkind56}
   - {type: punctuation, offset: 2980, content: (, id: KR4f0020_krp_050-bkkpn13}
+  - {type: voice, offset: 2980, length: 4, name: note, id: n4}
   - {type: punctuation, offset: 2984, content: /, id: KR4f0020_krp_050-bkkpn14}
   - {type: punctuation, offset: 2984, content: ), id: KR4f0020_krp_050-bkkpn15}
   - {type: 'kr:newline', offset: 2984, content: '
@@ -1918,6 +1922,7 @@ markers:
   - {type: line-break, offset: 4626, content: '', id: KR4f0020_WYG_050-22b07}
   - {type: substitution, offset: 4635, original: 黄, replacement: 黃, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20825}}
   - {type: punctuation, offset: 4640, content: (, id: KR4f0020_krp_050-bkkpn16}
+  - {type: voice, offset: 4640, length: 7, name: note, id: n5}
   - {type: punctuation, offset: 4644, content: /, id: KR4f0020_krp_050-bkkpn17}
   - {type: punctuation, offset: 4647, content: ), id: KR4f0020_krp_050-bkkpn18}
   - {type: 'kr:newline', offset: 4647, content: '
@@ -2020,4 +2025,4 @@ markers:
   - {type: variant, offset: 4720, length: 0, content: '', SBCK: 卷先生所手定以授佶編録者也佶戊辰春自閩游吳及先生之門授前後􅀋稾歸明年秋先生有書來招佶復至吳相從丘南四閱月彌得聞著述大指先生因歎曰當吾世誰定吾文者乎吾將倣歐陽公居士集例刪訂吾文且授子編録矣佶逡廵拜諾既告歸冬十月先生乃郵入閩未㡬先生病遂殁距書來時未四十日也嗚呼痛哉聞先生屬纊之前惓惓以兹集未成為憾佶追悼遺言晨夕謄寫起已己季冬訖壬申孟秋中間溯建水踰仙霞渡錢塘留禾州以及奠主丘南哭墓堯峰皆挾筆墨自從未輟校録幸告成書而先生已不及見矣嗚呼昔宋文憲濂爲黃文獻吳淵頴弟子佶家藏文獻集為文憲所自編其淵頴集則文憲編而舍人璲所謄寫也其潛溪文粹皆其門人劉剛樓璉林靜方孝孺輩傳寫刋於義門書塾錢尚書謙益猶及見之今先生之集固當與文獻文憲諸公並傳不朽佶何幸供役筆札挂名篇端竊附於門人編纂之列乎若先生品行學術與夫立朝立身之大節詳於誌狀傳頌於學士大夫之口者非佶固􅋘之識之所及不敢以書康熙壬申秋七月既望門人􅃸官林佶謹䟦}
   - {type: page-break, offset: 4720, content: '', id: KR4f0020_SBCK_041-1b}
   back: []
-hash: sha256:7fde623a02c29c3c080b478adbebc6b11c60282c0810249d441c7d3a1aa74c47
+hash: sha256:658b7609a31ef5cf1081df286da8b3899a461192848718339c6e198a10763cc1

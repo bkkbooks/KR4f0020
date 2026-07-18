@@ -22,6 +22,7 @@ markers:
   - {type: indent, offset: 16, content: 　　, id: KR4f0020_krp_039-bkkind3}
   - {type: substitution, offset: 17, original: 䟦, replacement: 跋, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19443}}
   - {type: punctuation, offset: 18, content: (, id: KR4f0020_krp_039-bkkpn1}
+  - {type: voice, offset: 18, length: 5, name: note, id: n1}
   - {type: punctuation, offset: 23, content: /, id: KR4f0020_krp_039-bkkpn2}
   - {type: punctuation, offset: 23, content: ), id: KR4f0020_krp_039-bkkpn3}
   - {type: 'kr:newline', offset: 23, content: '
@@ -816,6 +817,7 @@ markers:
       ', id: KR4f0020_krp_039-bkkkrnewl169}
   - {type: line-break, offset: 2836, content: '', id: KR4f0020_WYG_039-10a08}
   - {type: punctuation, offset: 2853, content: (, id: KR4f0020_krp_039-bkkpn4}
+  - {type: voice, offset: 2853, length: 35, name: note, id: n2}
   - {type: punctuation, offset: 2857, content: /, id: KR4f0020_krp_039-bkkpn5}
   - {type: punctuation, offset: 2861, content: ), id: KR4f0020_krp_039-bkkpn6}
   - {type: 'kr:newline', offset: 2861, content: '
@@ -2135,4 +2137,4 @@ markers:
       ', id: KR4f0020_krp_039-bkkkrnewl395}
   - {type: variant, offset: 6413, length: 0, content: '', SBCK: 終康熙壬申六月廿一日荔水莊中寫}
   back: []
-hash: sha256:0de4e53889e6d7f0913a1aebd5a191bafa4d8c2a4289db881daa6ce2f7603a00
+hash: sha256:0bb349e86b288a39414538edae90ef078eacfe2556641fe8c0f40529298192c2

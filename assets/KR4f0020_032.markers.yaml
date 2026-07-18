@@ -22,6 +22,7 @@ markers:
   - {type: line-break, offset: 16, content: '', id: KR4f0020_WYG_032-1a03}
   - {type: indent, offset: 16, content: 　　, id: KR4f0020_krp_032-bkkind3}
   - {type: punctuation, offset: 18, content: (, id: KR4f0020_krp_032-bkkpn1}
+  - {type: voice, offset: 18, length: 4, name: note, id: n1}
   - {type: punctuation, offset: 22, content: /, id: KR4f0020_krp_032-bkkpn2}
   - {type: punctuation, offset: 22, content: ), id: KR4f0020_krp_032-bkkpn3}
   - {type: 'kr:newline', offset: 22, content: '
@@ -2428,4 +2429,4 @@ markers:
   - {type: variant, offset: 7776, length: 0, content: '', SBCK: 終康熙壬申三月十日已未謹録於樸學齋堯峯文鈔卷三十三門人􅇋官林佶編}
   - {type: page-break, offset: 7776, content: '', id: KR4f0020_SBCK_033-1a}
   back: []
-hash: sha256:5a9a3f065dfdaa1260f51fd39bfd48eccb46687423dfe00b388cf537ebe48c4c
+hash: sha256:4b54157278235eb214e557767a947a87a6012fc779e62ab55f533bc0a444d951

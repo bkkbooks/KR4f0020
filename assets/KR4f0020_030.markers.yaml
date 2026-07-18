@@ -21,6 +21,7 @@ markers:
   - {type: line-break, offset: 15, content: '', id: KR4f0020_WYG_030-1a03}
   - {type: indent, offset: 15, content: 　　, id: KR4f0020_krp_030-bkkind3}
   - {type: punctuation, offset: 17, content: (, id: KR4f0020_krp_030-bkkpn1}
+  - {type: voice, offset: 17, length: 4, name: note, id: n1}
   - {type: punctuation, offset: 21, content: /, id: KR4f0020_krp_030-bkkpn2}
   - {type: punctuation, offset: 21, content: ), id: KR4f0020_krp_030-bkkpn3}
   - {type: 'kr:newline', offset: 21, content: '
@@ -2577,4 +2578,4 @@ markers:
   - {type: variant, offset: 7845, length: 0, content: '', SBCK: 終康熙壬申春正月佶既從吳歸閩復録於樸學齋時廿八日也堯峰文鈔卷三十一門人􅀱官林佶編}
   - {type: page-break, offset: 7845, content: '', id: KR4f0020_SBCK_031-1a}
   back: []
-hash: sha256:004bc098c0bec7923b54cb94f475fdbbf6646112225841b2cce90f2ad9c78547
+hash: sha256:03808b7607341a1eea68e90c5582edde472c5edfa4173e0a3974084d9271c558

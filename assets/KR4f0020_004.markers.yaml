@@ -21,6 +21,7 @@ markers:
   - {type: line-break, offset: 14, content: '', id: KR4f0020_WYG_004-1a03}
   - {type: indent, offset: 14, content: 　　, id: KR4f0020_krp_004-bkkind3}
   - {type: punctuation, offset: 17, content: (, id: KR4f0020_krp_004-bkkpn1}
+  - {type: voice, offset: 17, length: 4, name: note, id: n1}
   - {type: punctuation, offset: 21, content: /, id: KR4f0020_krp_004-bkkpn2}
   - {type: punctuation, offset: 21, content: ), id: KR4f0020_krp_004-bkkpn3}
   - {type: 'kr:newline', offset: 21, content: '
@@ -1089,4 +1090,4 @@ markers:
   - {type: variant, offset: 3351, length: 0, content: '', SBCK: 終堯峯文鈔卷五門人􅇋官林佶編}
   - {type: page-break, offset: 3351, content: '', id: KR4f0020_SBCK_005-1a}
   back: []
-hash: sha256:a28dc7f9fa1642167abd290d8c32b39e5eab4c6f3960387bbcb878d8848dc38a
+hash: sha256:5278bfcb147a1bbfb353b6634b767d5dbe94400c25ea54fd34aa5160c394e0fd
